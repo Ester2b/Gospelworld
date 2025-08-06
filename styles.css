@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  background-color: #5c4033; /* Marrom vintage */
+  color: #000000; /* Preto */
+}
+
+header {
+  background-color: #3e2a1e;
+  color: #a2510b; /* Bege claro */
+  text-align: center;
+  padding: 30px;
+  border-bottom: 4px solid #daa520; /* Dourado */
+}
+
+main {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+  background-color: #b15209; /* Fundo claro para contraste */
+  border-radius: 10px;
+}
+
+h2 {
+  color: #daa520; /* Dourado */
+}
+
+blockquote {
+  background-color: #fffacd;
+  padding: 15px;
+  border-left: 4px solid #daa520;
+  font-style: italic;
+}
+
+iframe {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+footer {
+  background-color: #3e2a1e;
+  color: #c6641e;
+  text-align: center;
+  padding: 20px;
+  border-top: 4px solid #daa520;
+}
